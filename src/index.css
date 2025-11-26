@@ -19,6 +19,10 @@ code {
     monospace;
 }
 
+.temp {
+  display: block;
+}
+
 #root {
   min-height: 100vh;
   display: flex;
